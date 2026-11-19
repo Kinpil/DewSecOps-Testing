@@ -1,0 +1,8 @@
+Работу выполнил: Самойловский Андрей Андреевич, группа ИТ 9.24.3.
+
+Команда запуска с жесткими флагами:
+docker run -d --name secure-api -p 8080:8080 --read-only --cap-drop ALL --security-opt no-new-privileges secure-api:v1
+
+Статус контейнера (docker inspect): "healthy".
+Размер образа: 135MB.
+Логи успешно записались в /var/log/app/app_logs.txt (Volume работает при --read-only).
