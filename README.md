@@ -13,3 +13,4 @@
 
 ### CI/CD
 * **[КТ 3. CI/CD](.github/workflows/student-ci.yml)** — Настроен пайплайн в GitHub Actions: запуск тестов, сборка Docker-образа, работа с зависимостями (jobs). Отчеты в `evidence/`.
+
