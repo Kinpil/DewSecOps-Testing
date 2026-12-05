@@ -12,4 +12,4 @@
 * **[КТ 2. Docker](lab/)** — Создание своего Dockerfile, работа с Compose (`compose.student.yaml`), Registry и томами. Отчеты находятся в папке `evidence/`.
 
 ### CI/CD
-* *(В процессе выполнения)*
+* **[КТ 3. CI/CD](.github/workflows/student-ci.yml)** — Настроен пайплайн в GitHub Actions: запуск тестов, сборка Docker-образа, работа с зависимостями (jobs). Отчеты в `evidence/`.
